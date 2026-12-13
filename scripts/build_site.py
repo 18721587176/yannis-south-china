@@ -89,7 +89,7 @@ def page_shell(title: str, description: str, body: str, page: str) -> str:
       </div>
       <div class="footer-bottom">
         <span>© <span data-current-year>2026</span> Yannis Chen</span>
-        <span class="footer-credit">Selected destination photos via <a href="photo-credits.html">Wikimedia Commons contributors</a>. Story entries are editable placeholders pending verified client material.</span>
+        <span class="footer-credit">Selected destination photos via <a href="photo-credits.html">Wikimedia Commons contributors</a>. Traveler photos supplied for the Yannis Chen trip archive.</span>
         <div class="footer-social">
           <a href="https://www.instagram.com/yannisinshenzhen" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
           <a href="contact.html" aria-label="WhatsApp">WA</a>
@@ -217,10 +217,10 @@ home_body = """
       <div class="wrap">
         <div class="section-head reveal">
           <div><span class="section-label">Yannis & Her Travelers</span><h2 class="section-title">The part after the photographs.</h2></div>
-          <p class="section-copy">The best travel memories are often small: a meal shared, a conversation understood, a place that suddenly feels familiar. This is where travelers’ own words and photos will live.</p>
+          <p class="section-copy">The best travel memories are often small: a meal shared, a conversation understood, a place that suddenly feels familiar. Step inside a growing archive of real people and real days on tour.</p>
         </div>
         <div class="story-showcase reveal">
-          <div class="story-photo" style="background-image:url('images/guangzhou-shangxiajiu.jpg')">
+          <div class="story-photo" style="background-image:url('images/stories/story-01.jpg'); background-position:center 32%;">
             <div class="story-photo-label"><span>Story archive</span><b>People, places, moments</b></div>
           </div>
           <div class="story-quote">
@@ -874,7 +874,7 @@ foshan_body = """
 
 stories_body = """
     <section class="page-hero">
-      <div class="page-hero__bg" style="background-image:url('images/guangzhou-shangxiajiu.jpg');"></div>
+      <div class="page-hero__bg" style="background-image:url('images/stories/story-07.jpg'); background-position:center 36%;"></div>
       <div class="page-hero__shade"></div>
       <div class="page-hero__inner">
         <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Yannis & Her Travelers</span></div>
@@ -889,8 +889,8 @@ stories_body = """
         <div class="story-intro reveal">
           <div><span class="section-label">A Different Kind of Gallery</span><h2>The part after the itinerary.</h2></div>
           <div class="story-intro__copy">
-            <p>Some travelers remember the first taste of morning tea. Others remember getting lost in a market and finding something unexpected. This page collects those personal moments in their own words and photographs.</p>
-            <div class="story-note"><strong>Content note:</strong> The three entries below are layout placeholders. Replace each marked quote, name, trip detail and photo with approved client material before sharing this section publicly.</div>
+            <p>Travel is remembered through people. These are real moments from private tours and city days — shared laughs on the glass bridge, a family lunch, a shopping stop, and the small pauses between the landmarks.</p>
+            <div class="story-note"><strong>Yannis &amp; Her Travelers:</strong> A growing photo archive. New traveler stories and written reflections can be added as more journeys are documented.</div>
           </div>
         </div>
       </div>
@@ -899,60 +899,60 @@ stories_body = """
     <section class="section section--paper-dim" aria-labelledby="stories-heading">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><span class="section-label">Traveler Archive</span><h2 class="section-title" id="stories-heading">Stories from the road</h2></div>
-          <p class="section-copy">Use the filters to organize feedback by destination. Each card is designed for a short quote, a longer memory and the traveler’s photo.</p>
+          <div><span class="section-label">Traveler Archive</span><h2 class="section-title" id="stories-heading">Moments with Yannis</h2></div>
+          <p class="section-copy">Eleven photographs from time spent together around South China. Use the filters to see moments from Gulongxia, Shenzhen and other city days.</p>
         </div>
-        <div class="story-filters reveal" aria-label="Filter stories by destination">
-          <button class="story-filter is-active" type="button" data-story-filter="all" aria-pressed="true">All stories</button>
-          <button class="story-filter" type="button" data-story-filter="shenzhen" aria-pressed="false">Shenzhen</button>
-          <button class="story-filter" type="button" data-story-filter="guangzhou" aria-pressed="false">Guangzhou</button>
+        <div class="story-filters reveal" aria-label="Filter client photos by trip type">
+          <button class="story-filter is-active" type="button" data-story-filter="all" aria-pressed="true">All moments</button>
           <button class="story-filter" type="button" data-story-filter="gulongxia" aria-pressed="false">Gulongxia</button>
-          <button class="story-filter" type="button" data-story-filter="foshan" aria-pressed="false">Foshan</button>
+          <button class="story-filter" type="button" data-story-filter="shenzhen" aria-pressed="false">Shenzhen</button>
+          <button class="story-filter" type="button" data-story-filter="city" aria-pressed="false">City moments</button>
         </div>
-        <div class="story-grid">
-          <article class="story-card reveal" data-story-card="shenzhen">
-            <div class="story-card__photo" style="background-image:url('images/shenzhen-skyline.jpg')"><span class="story-card__place">Shenzhen · Story slot 01</span></div>
-            <div class="story-card__content">
-              <span class="story-card__tag">Client words pending</span>
-              <blockquote>“Add a verified traveler quote here — the moment in Shenzhen they still talk about.”</blockquote>
-              <p>Add 2–4 sentences telling the story behind the quote: where you went, what happened, and why it stayed with them.</p>
-              <footer>Client name · Country · Travel year</footer>
-            </div>
-          </article>
-          <article class="story-card reveal" data-story-card="guangzhou">
-            <div class="story-card__photo" style="background-image:url('images/guangzhou-dimsum.jpg')"><span class="story-card__place">Guangzhou · Story slot 02</span></div>
-            <div class="story-card__content">
-              <span class="story-card__tag">Client words pending</span>
-              <blockquote>“Add a verified traveler quote here — perhaps a meal, a neighborhood or a conversation.”</blockquote>
-              <p>The best stories usually contain a small, specific detail. This area can hold a short paragraph or a longer travel memory.</p>
-              <footer>Client name · Country · Travel year</footer>
-            </div>
-          </article>
-          <article class="story-card reveal" data-story-card="gulongxia">
-            <div class="story-card__photo" style="background-image:url('images/gulongxia-hero.jpg'); background-position:center 48%;"><span class="story-card__place">Gulongxia · Story slot 03</span></div>
-            <div class="story-card__content">
-              <span class="story-card__tag">Client words pending</span>
-              <blockquote>“Add a verified traveler quote here — a canyon view, a shared challenge or a surprising day.”</blockquote>
-              <p>Replace this image with the traveler’s approved photo when available. A portrait, a candid moment or a favorite view all work.</p>
-              <footer>Client name · Country · Travel year</footer>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><span class="section-label">Photographs</span><h2 class="section-title">Moments between the stops</h2></div>
-          <p class="section-copy">The final gallery is ready for approved client photos. It can include portraits, meals, walks, performances and the imperfect moments that make a trip feel real.</p>
-        </div>
-        <div class="memory-strip reveal">
-          <div class="memory" style="background-image:url('images/yannis-portrait.jpg')"><span>Portrait / Client photo</span></div>
-          <div class="memory" style="background-image:url('images/guangzhou-chen-hall.jpg')"><span>Guangzhou / Shared memory</span></div>
-          <div class="memory" style="background-image:url('images/gulongxia-hero.jpg'); background-position:center 47%;"><span>Gulongxia / Shared memory</span></div>
-          <div class="memory" style="background-image:url('images/shenzhen-light-show.jpg')"><span>Shenzhen / Shared memory</span></div>
-          <div class="memory" style="background-image:url('images/foshan-lion-dance.jpg'); background-position:center 36%;"><span>Foshan / Shared memory</span></div>
+        <div class="story-masonry" aria-live="polite">
+          <figure class="story-photo-card reveal" data-story-card="gulongxia">
+            <img src="images/stories/story-01.jpg" alt="Yannis and two travelers on the glass bridge at Gulongxia" loading="lazy">
+            <figcaption><span>Gulongxia</span><b>Above the valley</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="gulongxia">
+            <img src="images/stories/story-02.jpg" alt="Yannis and two travelers taking a selfie on the Gulongxia glass bridge" loading="lazy">
+            <figcaption><span>Gulongxia</span><b>Taking it all in</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="city">
+            <img src="images/stories/story-03.jpg" alt="Yannis with a family during a sweet treat stop" loading="lazy">
+            <figcaption><span>City moments</span><b>A sweet stop together</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="city">
+            <img src="images/stories/story-04.jpg" alt="Yannis with two travelers during an afternoon around town" loading="lazy">
+            <figcaption><span>City moments</span><b>An afternoon on the go</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="city">
+            <img src="images/stories/story-05.jpg" alt="Yannis with two travelers during a shopping stop" loading="lazy">
+            <figcaption><span>City moments</span><b>Shopping-day smiles</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="city">
+            <img src="images/stories/story-06.jpg" alt="Yannis and travelers sharing a meal around a restaurant table" loading="lazy">
+            <figcaption><span>City moments</span><b>Around the table</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="gulongxia">
+            <img src="images/stories/story-07.jpg" alt="Yannis and two travelers with open arms on the suspension bridge at Gulongxia" loading="lazy">
+            <figcaption><span>Gulongxia</span><b>Clear skies, open arms</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="gulongxia">
+            <img src="images/stories/story-08.jpg" alt="Yannis with three travelers beneath a timber canopy" loading="lazy">
+            <figcaption><span>Gulongxia</span><b>A pause beneath the canopy</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="gulongxia">
+            <img src="images/stories/story-09.jpg" alt="Yannis with a traveler family on the Gulongxia glass platform" loading="lazy">
+            <figcaption><span>Gulongxia</span><b>Three generations on the bridge</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="shenzhen">
+            <img src="images/stories/story-10.jpg" alt="Yannis and travelers outside MixC in Shenzhen" loading="lazy">
+            <figcaption><span>Shenzhen</span><b>A city-center stop</b></figcaption>
+          </figure>
+          <figure class="story-photo-card reveal" data-story-card="shenzhen">
+            <img src="images/stories/story-11.jpg" alt="Yannis with a traveling couple beside a robot at a Shenzhen technology experience" loading="lazy">
+            <figcaption><span>Shenzhen</span><b>Meeting the robot barista</b></figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -960,13 +960,13 @@ stories_body = """
     <section class="section section--dark">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><span class="section-label">How to Add a Story</span><h2 class="section-title">A simple, verified process.</h2></div>
-          <p class="section-copy">Only publish feedback and photos with the traveler’s permission. Keep the original voice, remove personal details they do not want shared, and attribute the story accurately.</p>
+          <div><span class="section-label">The Human Side of Travel</span><h2 class="section-title">The photograph is only the beginning.</h2></div>
+          <p class="section-copy">Behind every picture is a conversation, a shared decision, a local recommendation or a moment when an unfamiliar place started to feel easier.</p>
         </div>
         <div class="values-row reveal">
-          <article class="value-card"><span>01</span><h3>Choose the quote</h3><p>A short sentence that captures the person’s own voice is more memorable than a polished marketing summary.</p></article>
-          <article class="value-card"><span>02</span><h3>Add one good photo</h3><p>Use an approved image with a clear connection to the story. Prefer a human moment over another landmark close-up.</p></article>
-          <article class="value-card"><span>03</span><h3>Keep the details true</h3><p>Use the correct name or agreed initials, destination and year. Do not invent results or combine different trips.</p></article>
+          <article class="value-card"><span>01</span><h3>Shared discovery</h3><p>The best days leave room for curiosity, questions and a stop that was never on the original schedule.</p></article>
+          <article class="value-card"><span>02</span><h3>Comfort away from home</h3><p>Language, food, transport and local etiquette become easier when someone is beside you who knows the way.</p></article>
+          <article class="value-card"><span>03</span><h3>Memories with people in them</h3><p>Landmarks provide the setting. The people around you are what make the day worth remembering.</p></article>
         </div>
       </div>
     </section>
@@ -974,7 +974,7 @@ stories_body = """
     <section class="cta-band">
       <div class="wrap reveal">
         <span class="section-label">Your story belongs here</span>
-        <h2>Traveled with Yannis? Share the moment you still remember.</h2>
+        <h2>Traveled with Yannis? Share the photo and moment you still remember.</h2>
         <a class="btn btn--gold" href="contact.html">Send your story</a>
       </div>
     </section>
@@ -987,8 +987,8 @@ videos_body = """
       <div class="page-hero__shade"></div>
       <div class="page-hero__inner">
         <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Videos</span></div>
-        <h1 class="page-title">Field notes<br>in motion.</h1>
-        <p class="page-subtitle">Short videos from Yannis’s travels, tours and practical guide work across South China.</p>
+        <h1 class="page-title">Video Guides</h1>
+        <p class="page-subtitle">Short videos from Yannis’s real tours, South China travels and practical guide work.</p>
         <div class="page-hero__footer"><span>Instagram reels</span><span>Travel tips</span><span>Local moments</span></div>
       </div>
     </section>
@@ -996,7 +996,7 @@ videos_body = """
     <section class="section">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><span class="section-label">Video Library</span><h2 class="section-title">Watch from the road</h2></div>
+          <div><span class="section-label">Video Library</span><h2 class="section-title">My China Entry Travel Videos</h2></div>
           <p class="section-copy">Videos open and play through Instagram. If an embed does not load because of your browser or network, use the direct link at the top of each card.</p>
         </div>
         <div class="video-grid">
@@ -1284,8 +1284,8 @@ write_page(
 )
 write_page(
     "videos.html",
-    "South China Travel Videos · Yannis Chen",
-    "Watch Yannis Chen's South China travel field notes and practical guide videos.",
+    "Video Guides · Yannis Chen",
+    "Watch Yannis Chen's South China travel and China entry guide videos.",
     videos_body,
 )
 write_page(

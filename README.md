@@ -21,16 +21,9 @@ The site follows the black, gold and warm-paper visual language of Yannis's orig
 - `contact.html` — trip inquiry form
 - `photo-credits.html` — image licensing information
 
-## Editing Client Stories
+## Client Stories
 
-The current story cards in `stories.html` are clearly marked layout placeholders. Before sharing the section publicly, replace:
-
-1. The quote with the traveler's verified words.
-2. The name with the traveler's name or agreed initials.
-3. The country and travel year with accurate details.
-4. The temporary destination image with an approved photo connected to that traveler.
-
-Only publish client feedback and photographs with permission.
+The client-story gallery currently uses the eleven traveler photographs supplied for the site. They are stored in `images/stories/` and organized into Gulongxia, Shenzhen and other city moments. Add quotes or longer written memories only when supplied and approved by the traveler.
 
 ## Preview Locally
 
