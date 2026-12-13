@@ -26,6 +26,18 @@ SOURCES = [
         Path(r"D:\18. 旅游创业\网站素材\微信图片_20261213155841_9880_8.png"),
         ROOT / "images" / "foshan-destination.jpg",
     ),
+    (
+        Path(r"D:\18. 旅游创业\网站素材\微信图片_20261213143952_9849_8.jpg"),
+        ROOT / "images" / "stories-cover.jpg",
+    ),
+    (
+        Path(r"C:\Users\单傲\Downloads\downloaded-image (1).jpeg"),
+        ROOT / "images" / "guangzhou-river-panorama.jpg",
+    ),
+    (
+        Path(r"D:\18. 旅游创业\深圳\深圳天文台.jpeg"),
+        ROOT / "images" / "video-hero-observatory.jpg",
+    ),
 ]
 
 

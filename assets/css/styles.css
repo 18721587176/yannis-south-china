@@ -1790,7 +1790,7 @@ ul {
 
 .video-frame {
   align-items: stretch;
-  background-position: center;
+  background-position: center 32%;
   background-size: cover;
   display: flex;
   flex: 1;
