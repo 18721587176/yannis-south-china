@@ -107,8 +107,8 @@ home_body = """
     <section class="home-hero" data-hero-slider aria-label="South China destinations">
       <div class="hero-slides" aria-hidden="true">
         <div class="hero-slide is-active" data-name="Shenzhen" data-chinese="深圳" style="background-image:url('images/shenzhen-hero.jpg')"></div>
-        <div class="hero-slide" data-name="Guangzhou" data-chinese="广州" style="background-image:url('images/guangzhou-canton-tower.jpg'); background-position:center 35%;"></div>
-        <div class="hero-slide" data-name="Gulongxia" data-chinese="古龙峡" style="background-image:url('images/gulongxia-hero.jpg'); background-position:center 45%;"></div>
+        <div class="hero-slide" data-name="Guangzhou" data-chinese="广州" style="background-image:url('images/guangzhou-tower-day.jpg'); background-position:center 44%;"></div>
+        <div class="hero-slide" data-name="Gulongxia" data-chinese="古龙峡" style="background-image:url('images/gulongxia-lantern.jpg'); background-position:center 58%;"></div>
         <div class="hero-slide" data-name="Foshan" data-chinese="佛山" style="background-image:url('images/foshan-lion-dance.jpg'); background-position:center 34%;"></div>
       </div>
       <div class="hero-shade" aria-hidden="true"></div>
@@ -220,7 +220,7 @@ home_body = """
           <p class="section-copy">The best travel memories are often small: a meal shared, a conversation understood, a place that suddenly feels familiar. Step inside a growing archive of real people and real days on tour.</p>
         </div>
         <div class="story-showcase reveal">
-          <div class="story-photo" style="background-image:url('images/stories/story-01.jpg'); background-position:center 32%;">
+          <div class="story-photo" style="background-image:url('images/stories/story-collage.jpg'); background-position:center;">
             <div class="story-photo-label"><span>Story archive</span><b>People, places, moments</b></div>
           </div>
           <div class="story-quote">
@@ -385,7 +385,7 @@ destinations_body = """
             </div>
           </a>
           <a class="destination-feature reveal" href="foshan.html">
-            <div class="destination-feature__bg" style="background-image:url('images/foshan-temple.jpg')"></div>
+            <div class="destination-feature__bg" style="background-image:url('images/foshan-destination.jpg')"></div>
             <div class="destination-feature__content">
               <span class="destination-feature__meta">04 · Kung fu and living craft</span>
               <h2>Foshan <small>佛山</small></h2>
@@ -874,7 +874,7 @@ foshan_body = """
 
 stories_body = """
     <section class="page-hero">
-      <div class="page-hero__bg" style="background-image:url('images/stories/story-07.jpg'); background-position:center 36%;"></div>
+      <div class="page-hero__bg" style="background-image:url('images/stories/story-collage.jpg'); background-position:center;"></div>
       <div class="page-hero__shade"></div>
       <div class="page-hero__inner">
         <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Yannis & Her Travelers</span></div>
@@ -1001,27 +1001,45 @@ videos_body = """
         </div>
         <div class="video-grid">
           <article class="video-card reveal">
-            <div class="video-card__head"><div><span>Field note 01</span><h2>From the guide’s camera</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/DYoEMzpJOjv/" target="_blank" rel="noopener">Open ↗</a></div>
-            <div class="video-frame" style="background-image:url('images/shenzhen-light-show.jpg')">
-              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYoEMzpJOjv/" data-instgrm-version="14"></blockquote>
+            <div class="video-card__head"><div><span>Instagram Reel 01</span><h2>South China, in motion</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Dg2iFRvItMJ/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/shenzhen-hero.jpg')">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dg2iFRvItMJ/" data-instgrm-version="14"></blockquote>
             </div>
           </article>
           <article class="video-card reveal">
-            <div class="video-card__head"><div><span>Field note 02</span><h2>South China in motion</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Dbe2PguIUXg/" target="_blank" rel="noopener">Open ↗</a></div>
-            <div class="video-frame" style="background-image:url('images/guangzhou-pearl-river.jpg')">
-              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dbe2PguIUXg/" data-instgrm-version="14"></blockquote>
+            <div class="video-card__head"><div><span>Instagram Reel 02</span><h2>A new view of the city</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/DgvmlGmhDKK/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/guangzhou-tower-day.jpg'); background-position:center 42%;">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgvmlGmhDKK/" data-instgrm-version="14"></blockquote>
             </div>
           </article>
           <article class="video-card reveal">
-            <div class="video-card__head"><div><span>Field note 03</span><h2>A local point of view</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Dbh2JI2odmo/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-card__head"><div><span>Instagram Reel 03</span><h2>Around Guangdong</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/DfrzUPLoQHK/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/gulongxia-lantern.jpg')">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DfrzUPLoQHK/" data-instgrm-version="14"></blockquote>
+            </div>
+          </article>
+          <article class="video-card reveal">
+            <div class="video-card__head"><div><span>Instagram Reel 04</span><h2>Practical travel notes</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/DbksLWyISCV/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/gulongxia-hero.jpg'); background-position:center 48%;">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbksLWyISCV/" data-instgrm-version="14"></blockquote>
+            </div>
+          </article>
+          <article class="video-card reveal">
+            <div class="video-card__head"><div><span>Instagram Reel 05</span><h2>A local point of view</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Dbh2JI2odmo/" target="_blank" rel="noopener">Open ↗</a></div>
             <div class="video-frame" style="background-image:url('images/foshan-lion-dance.jpg'); background-position:center 38%;">
               <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dbh2JI2odmo/" data-instgrm-version="14"></blockquote>
             </div>
           </article>
           <article class="video-card reveal">
-            <div class="video-card__head"><div><span>Field note 04</span><h2>Practical travel notes</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/DbksLWyISCV/" target="_blank" rel="noopener">Open ↗</a></div>
-            <div class="video-frame" style="background-image:url('images/gulongxia-hero.jpg'); background-position:center 48%;">
-              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbksLWyISCV/" data-instgrm-version="14"></blockquote>
+            <div class="video-card__head"><div><span>Instagram Reel 06</span><h2>Culture close up</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Df15AURodpC/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/guangzhou-chen-hall.jpg')">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Df15AURodpC/" data-instgrm-version="14"></blockquote>
+            </div>
+          </article>
+          <article class="video-card reveal">
+            <div class="video-card__head"><div><span>Instagram Reel 07</span><h2>Meet the travelers</h2></div><a class="video-card__external" href="https://www.instagram.com/reel/Df9t8pYIo4G/" target="_blank" rel="noopener">Open ↗</a></div>
+            <div class="video-frame" style="background-image:url('images/stories/story-collage.jpg')">
+              <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Df9t8pYIo4G/" data-instgrm-version="14"></blockquote>
             </div>
           </article>
         </div>
@@ -1041,7 +1059,7 @@ videos_body = """
 
 policy_body = """
     <section class="page-hero">
-      <div class="page-hero__bg" style="background-image:url('images/policy-hero.jpg');"></div>
+      <div class="page-hero__bg" style="background-image:url('images/policy-hero-section.jpg'); background-position:center;"></div>
       <div class="page-hero__shade"></div>
       <div class="page-hero__inner">
         <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Entry Policy</span></div>
@@ -1116,11 +1134,11 @@ policy_body = """
 
 contact_body = """
     <section class="page-hero">
-      <div class="page-hero__bg" style="background-image:url('images/guangzhou-pearl-river.jpg'); background-position:center 43%;"></div>
+      <div class="page-hero__bg" style="background-image:url('images/plan-my-trip-hero.jpg'); background-position:center;"></div>
       <div class="page-hero__shade"></div>
       <div class="page-hero__inner">
         <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Plan My Trip</span></div>
-        <h1 class="page-title">Let’s make it<br>your trip.</h1>
+        <h1 class="page-title">Let's make it<br>your trip.</h1>
         <p class="page-subtitle">Tell me who is traveling, when you arrive and what you hope South China feels like.</p>
         <div class="page-hero__footer"><span>Private itinerary</span><span>Direct reply</span><span>No generic package</span></div>
       </div>

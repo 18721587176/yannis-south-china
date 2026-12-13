@@ -1739,7 +1739,11 @@ ul {
 .video-grid {
   display: grid;
   gap: 24px;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.video-card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
 }
 
 .video-card {
@@ -2517,6 +2521,10 @@ ul {
 
   .video-grid {
     grid-template-columns: 1fr;
+  }
+
+  .video-card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
   }
 
   .contact-grid {

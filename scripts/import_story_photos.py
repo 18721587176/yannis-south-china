@@ -42,6 +42,38 @@ def main() -> None:
             )
             print(f"{source_name} -> {output_path.name} ({image.width}x{image.height})")
 
+    collage_width, collage_height, gap = 1600, 1200, 8
+    cell_width = (collage_width - gap) // 2
+    cell_height = (collage_height - gap) // 2
+    collage = Image.new("RGB", (collage_width, collage_height), "#F7F3EA")
+    collage_photos = ["story-01.jpg", "story-10.jpg", "story-06.jpg", "story-07.jpg"]
+    positions = [
+        (0, 0),
+        (cell_width + gap, 0),
+        (0, cell_height + gap),
+        (cell_width + gap, cell_height + gap),
+    ]
+
+    for photo_name, position in zip(collage_photos, positions):
+        with Image.open(OUTPUT_DIR / photo_name) as photo:
+            fitted = ImageOps.fit(
+                photo.convert("RGB"),
+                (cell_width, cell_height),
+                method=Image.Resampling.LANCZOS,
+                centering=(0.5, 0.42),
+            )
+            collage.paste(fitted, position)
+
+    collage_path = OUTPUT_DIR / "story-collage.jpg"
+    collage.save(
+        collage_path,
+        "JPEG",
+        quality=88,
+        optimize=True,
+        progressive=True,
+    )
+    print(f"Collage -> {collage_path.name} ({collage_width}x{collage_height})")
+
 
 if __name__ == "__main__":
     main()
